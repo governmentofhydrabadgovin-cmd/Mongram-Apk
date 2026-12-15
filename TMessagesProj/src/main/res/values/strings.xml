@@ -21,7 +21,7 @@
     <string name="SyncContacts">Sync Contacts</string>
     <string name="SyncContactsOn">Contacts from this device will be added to this account.</string>
     <string name="SyncContactsOff">Contacts from this device will not be added to this account.</string>
-    <stringMongram name="SyncContactsInfoOn">Contacts from this device will be added to your account.</string>
+    <string name="SyncContactsInfoOn">Contacts from this device will be added to your account.</string>
     <string name="SyncContactsInfoOff">Turn on to continuously sync contacts from this device with your account.</string>
     <string name="SyncContactsAdded">Contacts from this device were added to your account.</string>
     <string name="ConfirmCorrectNumber">Is this the correct number?</string>
