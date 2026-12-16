@@ -11,15 +11,10 @@ public class MongramBadge {
         if (userId == 8749190437L) {
             TLRPC.User user = MessagesController.getInstance(account).getUser(userId);
             if (user != null) {
-                if (user.first_name != null && !user.first_name.contains("⭐")) {
-                    user.first_name = user.first_name + " ⭐ Premium";
-                }
-                if (user.emoji_status == null) {
-                    user.emoji_status = new TLRPC.TL_emojiStatus();
-                    user.emoji_status.document_id = 6120806499674492772L;
-                }
-                user.color = new TLRPC.TL_peerColor();
-                user.color.color = 0;
+                // Doraemon emoji status
+                TLRPC.TL_emojiStatus status = new TLRPC.TL_emojiStatus();
+                status.document_id = 6120806499674492772L;
+                user.emoji_status = status;
             }
         }
     }
